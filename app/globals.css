@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #06080f;
+  --bg-charcoal: #0e1320;
+  --police-blue: #3b82f6;
+  --police-blue-light: #93c5fd;
+  --siren-red: #ef4444;
+  --siren-red-deep: #dc2626;
+  --text-primary: #f8fafc;
+  --text-muted: #94a3b8;
+}
+
+@theme inline {
+  --color-background: var(--bg-obsidian);
+  --color-foreground: var(--text-primary);
+  --color-gold: var(--police-blue);
+  --color-champagne: var(--police-blue-light);
+  --color-charcoal: var(--bg-charcoal);
+  --font-serif: var(--font-cinzel), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html,
+body {
+  background-color: #06080f;
+  color: #f8fafc;
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+}
+
+.font-royal {
+  font-family: var(--font-cinzel), Georgia, serif;
+}
+
+.royal-glass {
+  background: linear-gradient(
+    160deg,
+    rgba(16, 22, 38, 0.88) 0%,
+    rgba(8, 11, 20, 0.94) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(59, 130, 246, 0.28);
+  box-shadow:
+    0 12px 36px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(147, 197, 253, 0.14);
+}
+
+.royal-card-gold {
+  background: linear-gradient(
+    145deg,
+    rgba(23, 37, 84, 0.62) 0%,
+    rgba(10, 14, 26, 0.94) 52%,
+    rgba(69, 10, 10, 0.45) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(96, 165, 250, 0.42);
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.65),
+    -8px 0 26px rgba(37, 99, 235, 0.18),
+    8px 0 26px rgba(220, 38, 38, 0.18),
+    inset 0 1px 0 rgba(147, 197, 253, 0.22);
+}
+
+.btn-royal-gold {
+  background: linear-gradient(105deg, #2563eb 0%, #1d4ed8 46%, #dc2626 100%);
+  color: #ffffff;
+  font-weight: 700;
+  border: 1px solid rgba(147, 197, 253, 0.35);
+  box-shadow:
+    0 8px 24px rgba(37, 99, 235, 0.28),
+    0 4px 18px rgba(220, 38, 38, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.btn-royal-gold:hover:not(:disabled) {
+  filter: brightness(1.09);
+  box-shadow:
+    0 10px 28px rgba(59, 130, 246, 0.38),
+    0 6px 22px rgba(239, 68, 68, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.38);
+}
+
+.btn-royal-gold:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.btn-royal-outline {
+  background: rgba(14, 19, 32, 0.88);
+  color: #93c5fd;
+  border: 1px solid rgba(59, 130, 246, 0.38);
+}
+
+.btn-royal-outline:hover:not(:disabled) {
+  background: rgba(37, 99, 235, 0.16);
+  border-color: rgba(239, 68, 68, 0.55);
+  color: #ffffff;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(95deg, #60a5fa 0%, #f8fafc 48%, #f87171 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle police-strobe ambient backdrop (Blue left, Crimson right) */
+.court-backdrop {
+  background-image:
+    radial-gradient(
+      ellipse 55% 42% at 18% 0%,
+      rgba(37, 99, 235, 0.18) 0%,
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 55% 42% at 82% 0%,
+      rgba(220, 38, 38, 0.16) 0%,
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 60% 35% at 50% 100%,
+      rgba(37, 99, 235, 0.08) 0%,
+      transparent 72%
+    );
+}
